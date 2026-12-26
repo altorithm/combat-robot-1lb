@@ -1,1 +1,23 @@
+---
+title: "1 lb Combat Robot - Name"
+github: "https://github.com/altorithm/combat-robot-1lb"
+description: "A 2wd, 1 lb, vertical spinner combat robot"
+created_at: "2026-12-25"
+total_time: "___"
+---
 
+## December 25, 2026: Started Research on parts, began CAD
+
+I began researching for my bot what parts I wanted to use, what materials, etc. I will continue to research as I go, but I developed a basic sense of what I wanted to do.
+
+For my design, I was thinking of a wider robot, with the front acting as a funnel of sorts, forcing them towards my weapon in the center while also somewhat kinda winning the ground game a bit. However, to not get stuck where my weapon wouldn't reach them, the wedge/funnel would not be as far-reaching as my weapon (which honestly makes it sound a bit more generic LMAO). I would also have forks so that when I rush my opponent, I could get under them.
+
+To simplify the design to make it easier to CAD (since I don't have much experience), I drew inspiration from Spartan 30 (which, yes, I know is significantly heavier) and thought of using a sandwich where a center ring would be sandwiched by top and bottom plates.
+
+Today was mostly adding my parts to my Onshape file and doing some basic arranging, and then I did a little bit of CAD work on the overall layout of the robot, designing a very basic bottom plate.
+
+I spent most of my time researching today, so tomorrow I need to flesh out my design a bit and get that onto CAD.
+
+<img width="1839" height="1019" alt="image" src="https://github.com/user-attachments/assets/76eb3008-8102-443b-99b1-3b59a001f496" />
+
+**Total time spent: 3.5h**
