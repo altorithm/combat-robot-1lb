@@ -21,3 +21,17 @@ I spent most of my time researching today, so tomorrow I need to flesh out my de
 <img width="1839" height="1019" alt="image" src="https://github.com/user-attachments/assets/76eb3008-8102-443b-99b1-3b59a001f496" />
 
 **Total time spent: 3.5h**
+
+## December 26, 2026: Continued Researching and CAD
+
+Today I continued my research since I wasn't very sure about how to design my robot. I did figure out that the wheels I initially wanted to use and their wheel hubs were not the most optimal and will be switching to a different wheel design, meaning I will need to import those designs as well :D
+
+I know I said I drew inspiration from Spartan 30, but this is a vertical spinner, and my lack of CAD in the last two years has led me to avoid designing the weapon rails for now since I really don't know what I am doing.
+
+Today I mostly did more research, questioned my decisions, resized the base plates, CADed a basic wall structure while I struggled to design the front of my bot, and also CADed parts that didn't come with their files for CAD (battery, ESCs).
+
+Tomorrow I think I need to start work on the weapon rails, and come up with at least a prototype as to how the box will be structured so maybe I will have something that could possibly become a robot.
+
+<img width="940" height="544" alt="image" src="https://github.com/user-attachments/assets/990b771b-bd29-4063-9220-51f757dbb0c3" />
+
+**Total time spent: 3h**
