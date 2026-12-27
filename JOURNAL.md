@@ -3,7 +3,7 @@ title: "1 lb Combat Robot - Name"
 github: "https://github.com/altorithm/combat-robot-1lb"
 description: "A 2wd, 1 lb, vertical spinner combat robot"
 created_at: "2026-12-25"
-total_time: "___"
+total_time: "6.5h"
 ---
 
 ## December 25, 2026: Started Research on parts, began CAD
