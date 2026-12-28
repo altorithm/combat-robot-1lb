@@ -3,7 +3,7 @@ title: "1 lb Combat Robot - Name"
 github: "https://github.com/altorithm/combat-robot-1lb"
 description: "A 2wd, 1 lb, vertical spinner combat robot"
 created_at: "2026-12-25"
-total_time: "6.5h"
+total_time: "8h"
 ---
 
 ## December 25, 2026: Started Research on parts, began CAD
@@ -35,3 +35,17 @@ Tomorrow I think I need to start work on the weapon rails, and come up with at l
 <img width="940" height="544" alt="image" src="https://github.com/user-attachments/assets/990b771b-bd29-4063-9220-51f757dbb0c3" />
 
 **Total time spent: 3h**
+
+## December 27, 2026: Worked on a little bit of CAD
+
+I was short on time today, so I tried to support the motors. I added a little support underneath the back of the motor, and added a slot for the shaft that also allowed it to be put in easily.
+
+I tried to add screw holes, but I thoroughly confused myself and will probably start using the Repeat Ant Motor Mount as well to somewhat simplify the job on my end for a very small cost of a few bucks.
+
+Overall, didn't do much today, but my inexperience with CAD definitely held me back a bit.
+
+<img width="1075" height="564" alt="image" src="https://github.com/user-attachments/assets/24e34e24-e1d2-46e7-bb59-a69fa374d103" />
+
+<img width="789" height="687" alt="image" src="https://github.com/user-attachments/assets/9440010c-440a-4ecb-adb3-0d310e782b66" />
+
+**Total time spent: 1.5h**
