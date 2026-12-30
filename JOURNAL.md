@@ -3,7 +3,7 @@ title: "1 lb Combat Robot - Name"
 github: "https://github.com/altorithm/combat-robot-1lb"
 description: "A 2wd, 1 lb, vertical spinner combat robot"
 created_at: "2026-12-25"
-total_time: "8h"
+total_time: "11h"
 ---
 
 ## December 25, 2026: Started Research on parts, began CAD
@@ -49,3 +49,21 @@ Overall, didn't do much today, but my inexperience with CAD definitely held me b
 <img width="789" height="687" alt="image" src="https://github.com/user-attachments/assets/9440010c-440a-4ecb-adb3-0d310e782b66" />
 
 **Total time spent: 1.5h**
+
+## December 29, 2026: Switched Directions, Did some more Research, and did a touch of CAD
+
+Today I really thought about my robot and realized that I actually wanted to change directions. Originally, I wanted to do a vertical spinner, but I have instead changed my mind and decided to go in the other direction and make a horizontal midcutter.
+
+This is mostly because I was looking at my inspiration and favorite battlebots/combat robots, and I realized they're all horizontal spinners. Why should I chase the "meta" when I could just do something fun (and arguably somewhat easier, but not really by my own choice).
+
+However, I also made the decision to try to go with a "belt" (O-ring) drive spinner, which is something I've never done before but would like to challenge myself with. 
+
+After doing research on how to do an O-ring belt drive (which I will do tomorrow), I ended up finishing what I did on the 27th (which was figuring out the motor mounting situation), and also changing my wheels (for money and grip) and wheel hubs. I will try to finish my robot tomorrow.
+
+<img width="1150" height="644" alt="image" src="https://github.com/user-attachments/assets/957c1568-5fee-4767-9f62-1ed23ac258db" />
+
+<img width="529" height="392" alt="image" src="https://github.com/user-attachments/assets/18c2b3d0-d9d4-493c-974a-061f4d8a63fe" />
+
+<img width="977" height="470" alt="image" src="https://github.com/user-attachments/assets/35b312c4-a543-453b-8986-08e4ef277b73" />
+
+**Total time spent: 3h**
