@@ -3,7 +3,7 @@ title: "1 lb Combat Robot - Name"
 github: "https://github.com/altorithm/combat-robot-1lb"
 description: "A 2wd, 1 lb, vertical spinner combat robot"
 created_at: "2026-12-25"
-total_time: "11h"
+total_time: "19h"
 ---
 
 ## December 25, 2026: Started Research on parts, began CAD
@@ -67,3 +67,38 @@ After doing research on how to do an O-ring belt drive (which I will do tomorrow
 <img width="977" height="470" alt="image" src="https://github.com/user-attachments/assets/35b312c4-a543-453b-8986-08e4ef277b73" />
 
 **Total time spent: 3h**
+
+## December 30, 2026: More Research + some Reorganization
+
+I didn't do much on this day, besides some research and reorganizing the internal layout of my robot.
+
+I started by doing more research on how to make an O-ring belt drive weapon. Then I spent a bit of time thinking about where I should put my weapon motor, which is what is pictured in the screenshot.
+
+<img width="1627" height="988" alt="Screenshot 2026-12-30 195234" src="https://github.com/user-attachments/assets/b7bebe9d-4c2f-4e9f-b062-667e0fd838cc" />
+
+**Total time spent: 1h**
+
+## December 31, 2026: Research + Lots more CAD
+
+I actually did a lot of work on this day.
+
+So, I started by somewhat finishing the CAD of my TPU ring. Besides the lack of organization in the back of my chassis (which is now the back because I moved my motors to the front to prevent my wheels from getting clipped from the back), I felt that I mostly finished designing this part, and I will probably add some grippers to hold pieces like my power switch and battery in particular.
+
+Next, I extended my top and bottom plates forward so that I could actually have a weapon. So I extended forward a triangle to hold my weapon, and then, after doing some basic, primitive weight calculations, realized I forgot to account for my hardware, but also realized my plates weighed too much, so I added slots in the top to cut weight (depicted in the photo).
+
+However, while constantly changing the height of my TPU ring while deciding on my weapon dead shaft's dimensions, I spent a lot of time changing my sketches (such as the one for the motor cutouts) since they were not parameterized, but I don't think I'm at the level to start parameterizing my designs yet.
+
+Lastly, I started actually CADing my pulleys, starting with the one on my weapon motor. Speaking of, I spent forever choosing a weapon motor because I realized all the motors I was considering were too tall for how short my chassis was going to be. I was doing research mostly on 2207 motors since the motor I wanted to use originally was a 2204 (and my backup was a 2207). But then I found out that 2203.5 drone motors were actually mostly short enough, and ended up choosing my motor as the XNova Lighting 2203.5 drone motor.
+
+I spent most of my time today on this project (generally from when I finished lunch at 1 PM to midnight 😭 happy new years), which was honestly unfortunate considering my lack of considerable progress, but I think I can definitely finish before winter break ends.
+
+I also forgot to write the Dec 30 and Dec 31 journals, so I wrote them all on 1/1/2027.
+
+<img width="1383" height="1241" alt="image" src="https://github.com/user-attachments/assets/1a775eea-386d-4733-9b7e-dc69c044a148" />
+
+<img width="482" height="377" alt="image" src="https://github.com/user-attachments/assets/86129992-cb23-4639-b0b6-0e3d4144d046" />
+
+<img width="780" height="336" alt="Screenshot 2026-12-31 212516" src="https://github.com/user-attachments/assets/1f204c30-7916-494d-8af2-39a6d1ca43d0" />
+<sub>this is the cutout for the weapon motor wires, my pictures are all top down so like this isn't very visible</sub>
+
+**Total time spent: 7h**
